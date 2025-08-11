@@ -1,0 +1,1 @@
+# embeddings (bge-small, MPS)

@@ -1,0 +1,26 @@
+.
+├── data
+│   ├── cache
+│   ├── faiss
+│   ├── models
+│   ├── processed
+│   └── raw
+├── lattice
+│   ├── __init__.py
+│   ├── chunk.py
+│   ├── claims.py
+│   ├── detect.py
+│   ├── disagree.py
+│   ├── embed.py
+│   ├── eval.py
+│   ├── index.py
+│   ├── ingest.py
+│   ├── kg.py
+│   ├── rag.py
+│   ├── retrieve.py
+│   └── ui.py
+├── structure.txt
+└── tests
+    └── __init__.py
+
+9 directories, 15 files
